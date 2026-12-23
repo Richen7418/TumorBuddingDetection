@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Training outputs, checkpoints, and extracted features
+runs/
+features/
+eval_results/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Datasets
+datasets/
+data_*/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

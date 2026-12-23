@@ -1,0 +1,9 @@
+# TBDD dataset config template — Stage 2–4 (positive TB vs. hard-negative quasi-TB)
+# Replace `path` with your local TBDD fold directory containing labels from scripts/mine_hard_negatives.py.
+path: datasets/tbdd_stage2
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names: ['tumor_budding', 'quasi_tumor_budding']

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "Towards Accurate Tumor Budding Detection: A Benchmark Dataset and A Detection Approach Based on Implicit Annotation Standardization and Positive-Negative Feature Coupling"
+message: "If you use this codebase or the TBDD dataset in your research, please cite the following paper."
+type: software
+authors:
+  - family-names: Sun
+    given-names: Rui-Qing
+  - family-names: Fan
+    given-names: Zeng
+  - family-names: Dai
+    given-names: Boyang
+  - family-names: Su
+    given-names: Yiyan
+  - family-names: Hao
+    given-names: Qun
+  - family-names: Ye
+    given-names: Chuyang
+  - family-names: Zhang
+    given-names: Shaohui
+preferred-citation:
+  type: conference-paper
+  title: "Towards Accurate Tumor Budding Detection: A Benchmark Dataset and A Detection Approach Based on Implicit Annotation Standardization and Positive-Negative Feature Coupling"
+  authors:
+    - family-names: Sun
+      given-names: Rui-Qing
+    - family-names: Fan
+      given-names: Zeng
+    - family-names: Dai
+      given-names: Boyang
+    - family-names: Su
+      given-names: Yiyan
+    - family-names: Hao
+      given-names: Qun
+    - family-names: Ye
+      given-names: Chuyang
+    - family-names: Zhang
+      given-names: Shaohui
+  conference:
+    name: "Medical Image Computing and Computer Assisted Intervention – MICCAI 2025"
+  year: 2025
+repository-code: "https://github.com/J-F-AN/TumorBuddingDetection"
+license: GPL-3.0
